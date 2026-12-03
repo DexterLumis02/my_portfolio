@@ -1,0 +1,17 @@
+One photo per section. Put it in THIS folder using exactly these names (all lowercase).
+The extension can be .jpg, .jpeg, .png or .webp, any of them works.
+A name with no file yet shows a placeholder on the website.
+
+Hero photo                       profile       (currently the photo from your CV)
+About photo                      about         (currently the photo from your CV)
+Internship certificate           onebank-certificate
+Online Quiz Management System    quiz-1
+AIUB Scene                       aiub-scene-1
+TokenTune                        tokentune-1
+ICCA 2026 research               icca-poster
+Thesis research                  thesis-poster
+Gallery: Professional            gallery-professional-1
+Gallery: University & Graduation gallery-university-graduation-1
+Gallery: Research & Conferences  gallery-research-conferences-1
+Gallery: Awards & Achievements   gallery-awards-achievements-1
+Gallery: Internship              gallery-internship-1
